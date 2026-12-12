@@ -83,6 +83,31 @@ docs/images/      Schematic, layout and 3D renders used in this README
 - [ ] Betaflight / ArduPilot target configuration
 - [ ] Flight testing
 
+## Applications
+
+- Custom FPV flight controller for 5-inch and cinewhoop builds
+- Learning how an F4 flight controller is laid out: IMU isolation, power, OSD
+- Base design for a specialised UAV controller
+
+## FAQ
+
+<details><summary><b>Which firmware can it run?</b></summary>
+
+STM32F405 is the standard F4 target for Betaflight, INAV and ArduPilot; a target or hwdef file maps the pins.
+
+</details>
+
+<details><summary><b>Why ICM-42688-P?</b></summary>
+
+A modern low-noise IMU widely used in current flight controllers.
+
+</details>
+
+## Related searches
+
+If you were looking for any of these, you are in the right place: **STM32F405 flight controller PCB** · **DIY flight controller KiCad** · **Betaflight FC schematic** · **ICM-42688 flight controller** · **F4 FC with OSD** · **open source flight controller**.
+
+
 ## Contributing
 
 Spotted a layout issue or want to suggest a part swap? [Open an issue](https://github.com/Prateek-elec/custom-flight-controller-pcb/issues). Reviews from other FC designers are very welcome.
